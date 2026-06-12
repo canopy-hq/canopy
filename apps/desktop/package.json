@@ -61,7 +61,7 @@
     "@types/react": "catalog:",
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "^6.0.1",
-    "esbuild": "^0.27.4",
+    "esbuild": "^0.28.1",
     "happy-dom": "catalog:",
     "jsdom": "^29.0.1",
     "oxfmt": "^0.43.0",
